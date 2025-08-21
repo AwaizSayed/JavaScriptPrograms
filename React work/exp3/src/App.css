@@ -1,0 +1,18 @@
+/* App.css */
+ .Form-header
+ {
+    text-align: center;
+ }
+
+ .listDiv
+ {
+   border-style: solid;
+   border-color: black;
+   border-radius: 5px;
+   padding: 2px 2px 2px 5px;
+   
+ }
+ /* .Form-p
+ {
+  float:left;
+ } */

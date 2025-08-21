@@ -1,0 +1,80 @@
+// // Create   ->      post     ->     app.post
+// // Read     ->      get      ->     app.get
+// // Update   ->      put      ->     app.put
+// // delete   ->      delete   ->     app.delete
+// // action           method          express
+
+// //                   REST
+// // steps for using express
+// // 1 import
+// // 2 initialize
+// // 3 middleware
+// // 4 routing
+// // 5 server
+
+// // query params data access
+// // req.query.data;
+
+// // body data access
+// // req.body.data;
+
+// // params data access
+// // req.params.data;
+
+//-----------------------------//----------------------//--------------------------//
+// joi is used for schema validation
+
+// //* URL with input should be written after URL without input
+
+// {
+//     //empAwaiz data addition 1
+//     "empAwaiz" : {
+//         "name" : "Awaiz",
+//         "age" : 19,
+//         "salary" : 250000000,
+//         "role" : "Backend developer"
+//     },
+
+//     //empMohsin data addition 2
+//     "empMohsin" :{
+//         "name" : "Mohsin",
+//         "age" : 20,
+//         "salary" : 1010000000,
+//         "role" : "Backend Developer"
+//     },
+
+//     //empNasim data addition 3
+//     "empNasim" : {
+//         "name" : "Nasim",
+//         "age" : 25,
+//         "salary" : 1020000000,
+//         "role" : "Manager"
+//     },
+
+//     //empSamir data addition 4
+//     "empSamir" : {
+//         "name" : "Samir",
+//         "age" : 21,
+//         "salary" : 1050000000,
+//         "role" : "Frontend Developer"
+//     },
+
+//     //empWaqar data addition 5
+//     "empWaqar" : {
+//         "name" : "Waqar",
+//         "age" : 21,
+//         "salary" : 1100000000,
+//         "role" : "Mobile Application developer(I phone)"
+//     },
+
+//     //empSalman data addition 6
+//     "empSalman" : {
+//         "name" : "Salman",
+//         "age" : 21,
+//         "salary" : 1150000000,
+//         "role" : "Mobile Application developer(Android)"
+//     }
+//     //testing
+//     //"hashim" : "greate"
+
+// }
